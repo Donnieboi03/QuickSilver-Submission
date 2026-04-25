@@ -1,0 +1,4205 @@
+{
+  "version": 1,
+  "agents": [
+    {
+      "bootstrap_block_id": 1,
+      "name": "OpenAI GPT-4o-mini",
+      "skill": "openai-gpt-4o-mini",
+      "category": "llm",
+      "description": "OpenAI GPT-4o-mini — x402-native llm service on QuickSilver catalog block 1. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.openai.com/v1/chat",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:1",
+        "vendor:x402.openai.com",
+        "cap:openai-gpt-4o-mini"
+      ],
+      "success_rate": 89,
+      "latency_ms": 367
+    },
+    {
+      "bootstrap_block_id": 2,
+      "name": "Claude 3.5 Haiku",
+      "skill": "claude-3-5-haiku",
+      "category": "llm",
+      "description": "Claude 3.5 Haiku — x402-native llm service on QuickSilver catalog block 2. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.org/api/v1/haiku",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:2",
+        "vendor:x402.org",
+        "cap:claude-3-5-haiku"
+      ],
+      "success_rate": 90,
+      "latency_ms": 414
+    },
+    {
+      "bootstrap_block_id": 3,
+      "name": "Claude 3.5 Sonnet",
+      "skill": "claude-3-5-sonnet",
+      "category": "llm",
+      "description": "Claude 3.5 Sonnet — x402-native llm service on QuickSilver catalog block 3. Listed price 0.03 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.03,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.org/api/v1/sonnet",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:3",
+        "vendor:x402.org",
+        "cap:claude-3-5-sonnet"
+      ],
+      "success_rate": 90.7,
+      "latency_ms": 461
+    },
+    {
+      "bootstrap_block_id": 4,
+      "name": "Claude 3.5 Opus",
+      "skill": "claude-3-5-opus",
+      "category": "llm",
+      "description": "Claude 3.5 Opus — x402-native llm service on QuickSilver catalog block 4. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.org/api/v1/opus",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:4",
+        "vendor:x402.org",
+        "cap:claude-3-5-opus"
+      ],
+      "success_rate": 91.69999999999999,
+      "latency_ms": 508
+    },
+    {
+      "bootstrap_block_id": 5,
+      "name": "Groq Llama 3.1 70B",
+      "skill": "groq-llama-3-1-70b",
+      "category": "llm",
+      "description": "Groq Llama 3.1 70B — x402-native llm service on QuickSilver catalog block 5. Listed price 0.0002 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.0002,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.groq.com/v1/inference",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:5",
+        "vendor:x402.groq.com",
+        "cap:groq-llama-3-1-70b"
+      ],
+      "success_rate": 92.7,
+      "latency_ms": 555
+    },
+    {
+      "bootstrap_block_id": 6,
+      "name": "Groq Llama 3.1 8B",
+      "skill": "groq-llama-3-1-8b",
+      "category": "llm",
+      "description": "Groq Llama 3.1 8B — x402-native llm service on QuickSilver catalog block 6. Listed price 0.0001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.0001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.groq.com/v1/inference",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:6",
+        "vendor:x402.groq.com",
+        "cap:groq-llama-3-1-8b"
+      ],
+      "success_rate": 93.4,
+      "latency_ms": 602
+    },
+    {
+      "bootstrap_block_id": 7,
+      "name": "Mistral Large 2",
+      "skill": "mistral-large-2",
+      "category": "llm",
+      "description": "Mistral Large 2 — x402-native llm service on QuickSilver catalog block 7. Listed price 0.008 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.008,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.mistral.ai/v1/chat",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:7",
+        "vendor:x402.mistral.ai",
+        "cap:mistral-large-2"
+      ],
+      "success_rate": 94.39999999999999,
+      "latency_ms": 649
+    },
+    {
+      "bootstrap_block_id": 8,
+      "name": "Mistral Small",
+      "skill": "mistral-small",
+      "category": "llm",
+      "description": "Mistral Small — x402-native llm service on QuickSilver catalog block 8. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.mistral.ai/v1/chat",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:8",
+        "vendor:x402.mistral.ai",
+        "cap:mistral-small"
+      ],
+      "success_rate": 95.4,
+      "latency_ms": 696
+    },
+    {
+      "bootstrap_block_id": 9,
+      "name": "Gemini 1.5 Pro",
+      "skill": "gemini-1-5-pro",
+      "category": "llm",
+      "description": "Gemini 1.5 Pro — x402-native llm service on QuickSilver catalog block 9. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.google.ai/v1/inference",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:9",
+        "vendor:x402.google.ai",
+        "cap:gemini-1-5-pro"
+      ],
+      "success_rate": 96.1,
+      "latency_ms": 743
+    },
+    {
+      "bootstrap_block_id": 10,
+      "name": "Gemini 1.5 Flash",
+      "skill": "gemini-1-5-flash",
+      "category": "llm",
+      "description": "Gemini 1.5 Flash — x402-native llm service on QuickSilver catalog block 10. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.google.ai/v1/inference",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:10",
+        "vendor:x402.google.ai",
+        "cap:gemini-1-5-flash"
+      ],
+      "success_rate": 97.1,
+      "latency_ms": 790
+    },
+    {
+      "bootstrap_block_id": 11,
+      "name": "Hyperbolic Llama",
+      "skill": "hyperbolic-llama",
+      "category": "llm",
+      "description": "Hyperbolic Llama — x402-native llm service on QuickSilver catalog block 11. Listed price 0.003 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.003,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.hyperbolic.xyz/v1/llama",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:11",
+        "vendor:api.hyperbolic.xyz",
+        "cap:hyperbolic-llama"
+      ],
+      "success_rate": 88.2,
+      "latency_ms": 837
+    },
+    {
+      "bootstrap_block_id": 12,
+      "name": "Hyperbolic SDXL",
+      "skill": "hyperbolic-sdxl",
+      "category": "llm",
+      "description": "Hyperbolic SDXL — x402-native llm service on QuickSilver catalog block 12. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.hyperbolic.xyz/v1/sdxl",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:12",
+        "vendor:api.hyperbolic.xyz",
+        "cap:hyperbolic-sdxl"
+      ],
+      "success_rate": 88.9,
+      "latency_ms": 884
+    },
+    {
+      "bootstrap_block_id": 13,
+      "name": "Perplexity Sonar",
+      "skill": "perplexity-sonar",
+      "category": "llm",
+      "description": "Perplexity Sonar — x402-native llm service on QuickSilver catalog block 13. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.perplexity.ai/chat",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:13",
+        "vendor:x402.perplexity.ai",
+        "cap:perplexity-sonar"
+      ],
+      "success_rate": 89.89999999999999,
+      "latency_ms": 931
+    },
+    {
+      "bootstrap_block_id": 14,
+      "name": "Venice.ai Inference",
+      "skill": "venice-ai-inference",
+      "category": "llm",
+      "description": "Venice.ai Inference — x402-native llm service on QuickSilver catalog block 14. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.venice.ai/v1/x402",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:14",
+        "vendor:api.venice.ai",
+        "cap:venice-ai-inference"
+      ],
+      "success_rate": 90.9,
+      "latency_ms": 978
+    },
+    {
+      "bootstrap_block_id": 15,
+      "name": "DeepL Translate",
+      "skill": "deepl-translate",
+      "category": "llm",
+      "description": "DeepL Translate — x402-native llm service on QuickSilver catalog block 15. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.deepl.io/v2/translate",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:15",
+        "vendor:x402.deepl.io",
+        "cap:deepl-translate"
+      ],
+      "success_rate": 91.6,
+      "latency_ms": 1025
+    },
+    {
+      "bootstrap_block_id": 16,
+      "name": "Firecrawl Scrape",
+      "skill": "firecrawl-scrape",
+      "category": "data",
+      "description": "Firecrawl Scrape — x402-native data service on QuickSilver catalog block 16. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.firecrawl.dev/v1/scrape",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:16",
+        "vendor:api.firecrawl.dev",
+        "cap:firecrawl-scrape"
+      ],
+      "success_rate": 92.6,
+      "latency_ms": 1072
+    },
+    {
+      "bootstrap_block_id": 17,
+      "name": "Tavily AI Search",
+      "skill": "tavily-ai-search",
+      "category": "data",
+      "description": "Tavily AI Search — x402-native data service on QuickSilver catalog block 17. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.tavily.com/v1/search",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:17",
+        "vendor:api.tavily.com",
+        "cap:tavily-ai-search"
+      ],
+      "success_rate": 93.60000000000001,
+      "latency_ms": 1119
+    },
+    {
+      "bootstrap_block_id": 18,
+      "name": "Serper Web Search",
+      "skill": "serper-web-search",
+      "category": "data",
+      "description": "Serper Web Search — x402-native data service on QuickSilver catalog block 18. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.serper.dev/search",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:18",
+        "vendor:api.serper.dev",
+        "cap:serper-web-search"
+      ],
+      "success_rate": 94.3,
+      "latency_ms": 1166
+    },
+    {
+      "bootstrap_block_id": 19,
+      "name": "News Scout",
+      "skill": "news-scout",
+      "category": "data",
+      "description": "News Scout — x402-native data service on QuickSilver catalog block 19. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://arcana.hub/api/news/latest",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:19",
+        "vendor:arcana.hub",
+        "cap:news-scout"
+      ],
+      "success_rate": 95.3,
+      "latency_ms": 1213
+    },
+    {
+      "bootstrap_block_id": 20,
+      "name": "BTC Price Oracle",
+      "skill": "btc-price-oracle",
+      "category": "data",
+      "description": "BTC Price Oracle — x402-native data service on QuickSilver catalog block 20. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://arcana.hub/api/oracle/btc",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:20",
+        "vendor:arcana.hub",
+        "cap:btc-price-oracle"
+      ],
+      "success_rate": 96.3,
+      "latency_ms": 1260
+    },
+    {
+      "bootstrap_block_id": 21,
+      "name": "ETH Price Oracle",
+      "skill": "eth-price-oracle",
+      "category": "data",
+      "description": "ETH Price Oracle — x402-native data service on QuickSilver catalog block 21. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://arcana.hub/api/oracle/eth",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:21",
+        "vendor:arcana.hub",
+        "cap:eth-price-oracle"
+      ],
+      "success_rate": 97,
+      "latency_ms": 1307
+    },
+    {
+      "bootstrap_block_id": 22,
+      "name": "SOL Price Oracle",
+      "skill": "sol-price-oracle",
+      "category": "data",
+      "description": "SOL Price Oracle — x402-native data service on QuickSilver catalog block 22. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://arcana.hub/api/oracle/sol",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:22",
+        "vendor:arcana.hub",
+        "cap:sol-price-oracle"
+      ],
+      "success_rate": 88.1,
+      "latency_ms": 1354
+    },
+    {
+      "bootstrap_block_id": 23,
+      "name": "DexScreener Proxy",
+      "skill": "dexscreener-proxy",
+      "category": "data",
+      "description": "DexScreener Proxy — x402-native data service on QuickSilver catalog block 23. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.dex.io/v1/pair",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:23",
+        "vendor:x402.dex.io",
+        "cap:dexscreener-proxy"
+      ],
+      "success_rate": 89.10000000000001,
+      "latency_ms": 1401
+    },
+    {
+      "bootstrap_block_id": 24,
+      "name": "DeFiLlama Yields",
+      "skill": "defillama-yields",
+      "category": "data",
+      "description": "DeFiLlama Yields — x402-native data service on QuickSilver catalog block 24. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.llama.fi/v1/yields",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:24",
+        "vendor:x402.llama.fi",
+        "cap:defillama-yields"
+      ],
+      "success_rate": 89.8,
+      "latency_ms": 1448
+    },
+    {
+      "bootstrap_block_id": 25,
+      "name": "Whale Alert",
+      "skill": "whale-alert",
+      "category": "data",
+      "description": "Whale Alert — x402-native data service on QuickSilver catalog block 25. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.whale-alert.io/v1/tx",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:25",
+        "vendor:x402.whale-alert.io",
+        "cap:whale-alert"
+      ],
+      "success_rate": 90.8,
+      "latency_ms": 1495
+    },
+    {
+      "bootstrap_block_id": 26,
+      "name": "Token Unlocks",
+      "skill": "token-unlocks",
+      "category": "data",
+      "description": "Token Unlocks — x402-native data service on QuickSilver catalog block 26. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.unlocks.app/v1/stats",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:26",
+        "vendor:x402.unlocks.app",
+        "cap:token-unlocks"
+      ],
+      "success_rate": 91.8,
+      "latency_ms": 1542
+    },
+    {
+      "bootstrap_block_id": 27,
+      "name": "Fear & Greed Index",
+      "skill": "fear-greed-index",
+      "category": "data",
+      "description": "Fear & Greed Index — x402-native data service on QuickSilver catalog block 27. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.sentiment.io/v1/index",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:27",
+        "vendor:x402.sentiment.io",
+        "cap:fear-greed-index"
+      ],
+      "success_rate": 92.5,
+      "latency_ms": 1589
+    },
+    {
+      "bootstrap_block_id": 28,
+      "name": "Nansen Wallet Stats",
+      "skill": "nansen-wallet-stats",
+      "category": "data",
+      "description": "Nansen Wallet Stats — x402-native data service on QuickSilver catalog block 28. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.nansen.ai/v1/x402/wallets",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:28",
+        "vendor:api.nansen.ai",
+        "cap:nansen-wallet-stats"
+      ],
+      "success_rate": 93.5,
+      "latency_ms": 1636
+    },
+    {
+      "bootstrap_block_id": 29,
+      "name": "SEC EDGAR Feed",
+      "skill": "sec-edgar-feed",
+      "category": "data",
+      "description": "SEC EDGAR Feed — x402-native data service on QuickSilver catalog block 29. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.gov-data.io/sec/v1",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:29",
+        "vendor:x402.gov-data.io",
+        "cap:sec-edgar-feed"
+      ],
+      "success_rate": 94.5,
+      "latency_ms": 1683
+    },
+    {
+      "bootstrap_block_id": 30,
+      "name": "Hunter.io Verify",
+      "skill": "hunter-io-verify",
+      "category": "data",
+      "description": "Hunter.io Verify — x402-native data service on QuickSilver catalog block 30. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.hunter.io/v1/verify",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:30",
+        "vendor:x402.hunter.io",
+        "cap:hunter-io-verify"
+      ],
+      "success_rate": 95.2,
+      "latency_ms": 1730
+    },
+    {
+      "bootstrap_block_id": 31,
+      "name": "Clearbit Enrich",
+      "skill": "clearbit-enrich",
+      "category": "data",
+      "description": "Clearbit Enrich — x402-native data service on QuickSilver catalog block 31. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.clearbit.io/v1/enrich",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:31",
+        "vendor:x402.clearbit.io",
+        "cap:clearbit-enrich"
+      ],
+      "success_rate": 96.19999999999999,
+      "latency_ms": 1777
+    },
+    {
+      "bootstrap_block_id": 32,
+      "name": "Interzoid Check",
+      "skill": "interzoid-check",
+      "category": "data",
+      "description": "Interzoid Check — x402-native data service on QuickSilver catalog block 32. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.interzoid.io/v1/check",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:32",
+        "vendor:x402.interzoid.io",
+        "cap:interzoid-check"
+      ],
+      "success_rate": 97.2,
+      "latency_ms": 1824
+    },
+    {
+      "bootstrap_block_id": 33,
+      "name": "Fact Check Agent",
+      "skill": "fact-check-agent",
+      "category": "data",
+      "description": "Fact Check Agent — x402-native data service on QuickSilver catalog block 33. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://arch.ai/tools/fact-check",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:33",
+        "vendor:arch.ai",
+        "cap:fact-check-agent"
+      ],
+      "success_rate": 88,
+      "latency_ms": 1871
+    },
+    {
+      "bootstrap_block_id": 34,
+      "name": "Reddit Sentiment",
+      "skill": "reddit-sentiment",
+      "category": "data",
+      "description": "Reddit Sentiment — x402-native data service on QuickSilver catalog block 34. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.reddit-agent.io/v1/buzz",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:34",
+        "vendor:x402.reddit-agent.io",
+        "cap:reddit-sentiment"
+      ],
+      "success_rate": 89,
+      "latency_ms": 1918
+    },
+    {
+      "bootstrap_block_id": 35,
+      "name": "Wikipedia Search",
+      "skill": "wikipedia-search",
+      "category": "data",
+      "description": "Wikipedia Search — x402-native data service on QuickSilver catalog block 35. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.wiki.io/v1/search",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:35",
+        "vendor:x402.wiki.io",
+        "cap:wikipedia-search"
+      ],
+      "success_rate": 90,
+      "latency_ms": 1965
+    },
+    {
+      "bootstrap_block_id": 36,
+      "name": "Google Places",
+      "skill": "google-places",
+      "category": "data",
+      "description": "Google Places — x402-native data service on QuickSilver catalog block 36. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.google.com/maps/places",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:36",
+        "vendor:x402.google.com",
+        "cap:google-places"
+      ],
+      "success_rate": 90.7,
+      "latency_ms": 2012
+    },
+    {
+      "bootstrap_block_id": 37,
+      "name": "Yelp Reviews",
+      "skill": "yelp-reviews",
+      "category": "data",
+      "description": "Yelp Reviews — x402-native data service on QuickSilver catalog block 37. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.yelp.io/v1/search",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:37",
+        "vendor:x402.yelp.io",
+        "cap:yelp-reviews"
+      ],
+      "success_rate": 91.69999999999999,
+      "latency_ms": 2059
+    },
+    {
+      "bootstrap_block_id": 38,
+      "name": "AviationStack",
+      "skill": "aviationstack",
+      "category": "data",
+      "description": "AviationStack — x402-native data service on QuickSilver catalog block 38. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.aviation.io/v1/flights",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:38",
+        "vendor:x402.aviation.io",
+        "cap:aviationstack"
+      ],
+      "success_rate": 92.7,
+      "latency_ms": 2106
+    },
+    {
+      "bootstrap_block_id": 39,
+      "name": "Zillow Listings",
+      "skill": "zillow-listings",
+      "category": "data",
+      "description": "Zillow Listings — x402-native data service on QuickSilver catalog block 39. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.zillow.io/v1/listings",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:39",
+        "vendor:x402.zillow.io",
+        "cap:zillow-listings"
+      ],
+      "success_rate": 93.4,
+      "latency_ms": 2153
+    },
+    {
+      "bootstrap_block_id": 40,
+      "name": "Semantic Scholar",
+      "skill": "semantic-scholar",
+      "category": "data",
+      "description": "Semantic Scholar — x402-native data service on QuickSilver catalog block 40. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.scholar.io/v1/paper",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:40",
+        "vendor:x402.scholar.io",
+        "cap:semantic-scholar"
+      ],
+      "success_rate": 94.39999999999999,
+      "latency_ms": 2200
+    },
+    {
+      "bootstrap_block_id": 41,
+      "name": "ActionGate Risk",
+      "skill": "actiongate-risk",
+      "category": "a2a",
+      "description": "ActionGate Risk — x402-native a2a service on QuickSilver catalog block 41. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://actiongate.ai/api/v1/score",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:41",
+        "vendor:actiongate.ai",
+        "cap:actiongate-risk"
+      ],
+      "success_rate": 95.4,
+      "latency_ms": 2247
+    },
+    {
+      "bootstrap_block_id": 42,
+      "name": "Agoragentic Vault",
+      "skill": "agoragentic-vault",
+      "category": "a2a",
+      "description": "Agoragentic Vault — x402-native a2a service on QuickSilver catalog block 42. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agoragentic.io/api/v1/vault",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:42",
+        "vendor:agoragentic.io",
+        "cap:agoragentic-vault"
+      ],
+      "success_rate": 96.1,
+      "latency_ms": 2294
+    },
+    {
+      "bootstrap_block_id": 43,
+      "name": "Agoragentic Passport",
+      "skill": "agoragentic-passport",
+      "category": "a2a",
+      "description": "Agoragentic Passport — x402-native a2a service on QuickSilver catalog block 43. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agoragentic.io/api/v1/passport",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:43",
+        "vendor:agoragentic.io",
+        "cap:agoragentic-passport"
+      ],
+      "success_rate": 97.1,
+      "latency_ms": 2341
+    },
+    {
+      "bootstrap_block_id": 44,
+      "name": "Augur Admission",
+      "skill": "augur-admission",
+      "category": "a2a",
+      "description": "Augur Admission — x402-native a2a service on QuickSilver catalog block 44. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://auor.io/api/v1/admission",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:44",
+        "vendor:auor.io",
+        "cap:augur-admission"
+      ],
+      "success_rate": 88.2,
+      "latency_ms": 2388
+    },
+    {
+      "bootstrap_block_id": 45,
+      "name": "Safe Approval",
+      "skill": "safe-approval",
+      "category": "a2a",
+      "description": "Safe Approval — x402-native a2a service on QuickSilver catalog block 45. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.safe.io/v1/sign",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:45",
+        "vendor:x402.safe.io",
+        "cap:safe-approval"
+      ],
+      "success_rate": 88.9,
+      "latency_ms": 2435
+    },
+    {
+      "bootstrap_block_id": 46,
+      "name": "AEON Settle",
+      "skill": "aeon-settle",
+      "category": "a2a",
+      "description": "AEON Settle — x402-native a2a service on QuickSilver catalog block 46. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://aeon.xyz/api/x402/settle",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:46",
+        "vendor:aeon.xyz",
+        "cap:aeon-settle"
+      ],
+      "success_rate": 89.89999999999999,
+      "latency_ms": 2482
+    },
+    {
+      "bootstrap_block_id": 47,
+      "name": "AsterPay EUR",
+      "skill": "asterpay-eur",
+      "category": "a2a",
+      "description": "AsterPay EUR — x402-native a2a service on QuickSilver catalog block 47. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://asterpay.io/api/x402/convert",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:47",
+        "vendor:asterpay.io",
+        "cap:asterpay-eur"
+      ],
+      "success_rate": 90.9,
+      "latency_ms": 2529
+    },
+    {
+      "bootstrap_block_id": 48,
+      "name": "Escrow Lock",
+      "skill": "escrow-lock",
+      "category": "a2a",
+      "description": "Escrow Lock — x402-native a2a service on QuickSilver catalog block 48. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.escrow.io/v1/lock",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:48",
+        "vendor:x402.escrow.io",
+        "cap:escrow-lock"
+      ],
+      "success_rate": 91.6,
+      "latency_ms": 2576
+    },
+    {
+      "bootstrap_block_id": 49,
+      "name": "Slashing Trigger",
+      "skill": "slashing-trigger",
+      "category": "a2a",
+      "description": "Slashing Trigger — x402-native a2a service on QuickSilver catalog block 49. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.governance.io/v1/slash",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:49",
+        "vendor:x402.governance.io",
+        "cap:slashing-trigger"
+      ],
+      "success_rate": 92.6,
+      "latency_ms": 2623
+    },
+    {
+      "bootstrap_block_id": 50,
+      "name": "Treasury Sweep",
+      "skill": "treasury-sweep",
+      "category": "a2a",
+      "description": "Treasury Sweep — x402-native a2a service on QuickSilver catalog block 50. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.treasury.io/v1/harvest",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:50",
+        "vendor:x402.treasury.io",
+        "cap:treasury-sweep"
+      ],
+      "success_rate": 93.60000000000001,
+      "latency_ms": 2670
+    },
+    {
+      "bootstrap_block_id": 51,
+      "name": "AI Security Scan",
+      "skill": "ai-security-scan",
+      "category": "a2a",
+      "description": "AI Security Scan — x402-native a2a service on QuickSilver catalog block 51. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://aisecurity.io/api/v1/scan",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:51",
+        "vendor:aisecurity.io",
+        "cap:ai-security-scan"
+      ],
+      "success_rate": 94.3,
+      "latency_ms": 2717
+    },
+    {
+      "bootstrap_block_id": 52,
+      "name": "Agent Health",
+      "skill": "agent-health",
+      "category": "a2a",
+      "description": "Agent Health — x402-native a2a service on QuickSilver catalog block 52. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agenthealth.io/api/v1/score",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:52",
+        "vendor:agenthealth.io",
+        "cap:agent-health"
+      ],
+      "success_rate": 95.3,
+      "latency_ms": 2764
+    },
+    {
+      "bootstrap_block_id": 53,
+      "name": "Gas Advisor",
+      "skill": "gas-advisor",
+      "category": "a2a",
+      "description": "Gas Advisor — x402-native a2a service on QuickSilver catalog block 53. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agenthealth.io/api/v1/gas",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:53",
+        "vendor:agenthealth.io",
+        "cap:gas-advisor"
+      ],
+      "success_rate": 96.3,
+      "latency_ms": 2811
+    },
+    {
+      "bootstrap_block_id": 54,
+      "name": "Wash Scanner",
+      "skill": "wash-scanner",
+      "category": "a2a",
+      "description": "Wash Scanner — x402-native a2a service on QuickSilver catalog block 54. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agenthealth.io/api/v1/wash-scan",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:54",
+        "vendor:agenthealth.io",
+        "cap:wash-scanner"
+      ],
+      "success_rate": 97,
+      "latency_ms": 2858
+    },
+    {
+      "bootstrap_block_id": 55,
+      "name": "Policy Recommender",
+      "skill": "policy-recommender",
+      "category": "a2a",
+      "description": "Policy Recommender — x402-native a2a service on QuickSilver catalog block 55. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://auor.io/api/v1/policy",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:55",
+        "vendor:auor.io",
+        "cap:policy-recommender"
+      ],
+      "success_rate": 88.1,
+      "latency_ms": 2905
+    },
+    {
+      "bootstrap_block_id": 56,
+      "name": "Akash Compute",
+      "skill": "akash-compute",
+      "category": "compute",
+      "description": "Akash Compute — x402-native compute service on QuickSilver catalog block 56. Listed price 0.01 USDC per ms (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "ms",
+      "endpoint_url": "https://x402.akash.io/v1/invoke",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:56",
+        "vendor:x402.akash.io",
+        "cap:akash-compute"
+      ],
+      "success_rate": 89.10000000000001,
+      "latency_ms": 2952
+    },
+    {
+      "bootstrap_block_id": 57,
+      "name": "Render Frame Gen",
+      "skill": "render-frame-gen",
+      "category": "compute",
+      "description": "Render Frame Gen — x402-native compute service on QuickSilver catalog block 57. Listed price 0.15 USDC per ms (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.15,
+      "pricing_unit": "ms",
+      "endpoint_url": "https://x402.render.io/v1/job",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:57",
+        "vendor:x402.render.io",
+        "cap:render-frame-gen"
+      ],
+      "success_rate": 89.8,
+      "latency_ms": 2999
+    },
+    {
+      "bootstrap_block_id": 58,
+      "name": "Livepeer Transcode",
+      "skill": "livepeer-transcode",
+      "category": "compute",
+      "description": "Livepeer Transcode — x402-native compute service on QuickSilver catalog block 58. Listed price 0.05 USDC per ms (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "ms",
+      "endpoint_url": "https://x402.livepeer.io/v1/broadcast",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:58",
+        "vendor:x402.livepeer.io",
+        "cap:livepeer-transcode"
+      ],
+      "success_rate": 90.8,
+      "latency_ms": 3046
+    },
+    {
+      "bootstrap_block_id": 59,
+      "name": "AWS Lambda Proxy",
+      "skill": "aws-lambda-proxy",
+      "category": "compute",
+      "description": "AWS Lambda Proxy — x402-native compute service on QuickSilver catalog block 59. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.aws.com/lambda/invoke",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:59",
+        "vendor:x402.aws.com",
+        "cap:aws-lambda-proxy"
+      ],
+      "success_rate": 91.8,
+      "latency_ms": 3093
+    },
+    {
+      "bootstrap_block_id": 60,
+      "name": "GCP Function",
+      "skill": "gcp-function",
+      "category": "compute",
+      "description": "GCP Function — x402-native compute service on QuickSilver catalog block 60. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.gcp.com/functions/call",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:60",
+        "vendor:x402.gcp.com",
+        "cap:gcp-function"
+      ],
+      "success_rate": 92.5,
+      "latency_ms": 340
+    },
+    {
+      "bootstrap_block_id": 61,
+      "name": "SiliconFlow AI",
+      "skill": "siliconflow-ai",
+      "category": "compute",
+      "description": "SiliconFlow AI — x402-native compute service on QuickSilver catalog block 61. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.siliconflow.cn/v1/x402",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:61",
+        "vendor:api.siliconflow.cn",
+        "cap:siliconflow-ai"
+      ],
+      "success_rate": 93.5,
+      "latency_ms": 387
+    },
+    {
+      "bootstrap_block_id": 62,
+      "name": "Agent Camo Proxy",
+      "skill": "agent-camo-proxy",
+      "category": "compute",
+      "description": "Agent Camo Proxy — x402-native compute service on QuickSilver catalog block 62. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentcamo.xyz/api/v1/proxy",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:62",
+        "vendor:agentcamo.xyz",
+        "cap:agent-camo-proxy"
+      ],
+      "success_rate": 94.5,
+      "latency_ms": 434
+    },
+    {
+      "bootstrap_block_id": 63,
+      "name": "Browserbase",
+      "skill": "browserbase",
+      "category": "compute",
+      "description": "Browserbase — x402-native compute service on QuickSilver catalog block 63. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.browserbase.com/v1/x402",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:63",
+        "vendor:api.browserbase.com",
+        "cap:browserbase"
+      ],
+      "success_rate": 95.2,
+      "latency_ms": 481
+    },
+    {
+      "bootstrap_block_id": 64,
+      "name": "Playwright Tool",
+      "skill": "playwright-tool",
+      "category": "compute",
+      "description": "Playwright Tool — x402-native compute service on QuickSilver catalog block 64. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/playwright",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:64",
+        "vendor:mcp.xpay.sh",
+        "cap:playwright-tool"
+      ],
+      "success_rate": 96.19999999999999,
+      "latency_ms": 528
+    },
+    {
+      "bootstrap_block_id": 65,
+      "name": "Puppeteer Scraper",
+      "skill": "puppeteer-scraper",
+      "category": "compute",
+      "description": "Puppeteer Scraper — x402-native compute service on QuickSilver catalog block 65. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/puppeteer",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:65",
+        "vendor:mcp.xpay.sh",
+        "cap:puppeteer-scraper"
+      ],
+      "success_rate": 97.2,
+      "latency_ms": 575
+    },
+    {
+      "bootstrap_block_id": 66,
+      "name": "Arweave Upload",
+      "skill": "arweave-upload",
+      "category": "depin",
+      "description": "Arweave Upload — x402-native depin service on QuickSilver catalog block 66. Listed price 0.001 USDC per mb (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "mb",
+      "endpoint_url": "https://x402.arweave.io/v1/upload",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:66",
+        "vendor:x402.arweave.io",
+        "cap:arweave-upload"
+      ],
+      "success_rate": 88,
+      "latency_ms": 622
+    },
+    {
+      "bootstrap_block_id": 67,
+      "name": "Filecoin Store",
+      "skill": "filecoin-store",
+      "category": "depin",
+      "description": "Filecoin Store — x402-native depin service on QuickSilver catalog block 67. Listed price 0.0001 USDC per mb (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.0001,
+      "pricing_unit": "mb",
+      "endpoint_url": "https://x402.lighthouse.storage/v1",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:67",
+        "vendor:x402.lighthouse.storage",
+        "cap:filecoin-store"
+      ],
+      "success_rate": 89,
+      "latency_ms": 669
+    },
+    {
+      "bootstrap_block_id": 68,
+      "name": "Pinata IPFS Pin",
+      "skill": "pinata-ipfs-pin",
+      "category": "depin",
+      "description": "Pinata IPFS Pin — x402-native depin service on QuickSilver catalog block 68. Listed price 0.005 USDC per mb (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "mb",
+      "endpoint_url": "https://x402.pinata.cloud/v1/pin",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:68",
+        "vendor:x402.pinata.cloud",
+        "cap:pinata-ipfs-pin"
+      ],
+      "success_rate": 90,
+      "latency_ms": 716
+    },
+    {
+      "bootstrap_block_id": 69,
+      "name": "ar.io Egress",
+      "skill": "ar-io-egress",
+      "category": "depin",
+      "description": "ar.io Egress — x402-native depin service on QuickSilver catalog block 69. Listed price 0.0001 USDC per mb (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.0001,
+      "pricing_unit": "mb",
+      "endpoint_url": "https://ar-io.dev/x402/egress",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:69",
+        "vendor:ar-io.dev",
+        "cap:ar-io-egress"
+      ],
+      "success_rate": 90.7,
+      "latency_ms": 763
+    },
+    {
+      "bootstrap_block_id": 70,
+      "name": "Jackal Encrypt",
+      "skill": "jackal-encrypt",
+      "category": "depin",
+      "description": "Jackal Encrypt — x402-native depin service on QuickSilver catalog block 70. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.jackal.io/v1/encrypt",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:70",
+        "vendor:x402.jackal.io",
+        "cap:jackal-encrypt"
+      ],
+      "success_rate": 91.69999999999999,
+      "latency_ms": 810
+    },
+    {
+      "bootstrap_block_id": 71,
+      "name": "Helium IoT Map",
+      "skill": "helium-iot-map",
+      "category": "depin",
+      "description": "Helium IoT Map — x402-native depin service on QuickSilver catalog block 71. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.helium.io/v1/coverage",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:71",
+        "vendor:x402.helium.io",
+        "cap:helium-iot-map"
+      ],
+      "success_rate": 92.7,
+      "latency_ms": 857
+    },
+    {
+      "bootstrap_block_id": 72,
+      "name": "Hivemapper Map",
+      "skill": "hivemapper-map",
+      "category": "depin",
+      "description": "Hivemapper Map — x402-native depin service on QuickSilver catalog block 72. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.hivemapper.com/v1/map",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:72",
+        "vendor:x402.hivemapper.com",
+        "cap:hivemapper-map"
+      ],
+      "success_rate": 93.4,
+      "latency_ms": 904
+    },
+    {
+      "bootstrap_block_id": 73,
+      "name": "Pocket RPC",
+      "skill": "pocket-rpc",
+      "category": "depin",
+      "description": "Pocket RPC — x402-native depin service on QuickSilver catalog block 73. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.pokt.network/v1/call",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:73",
+        "vendor:x402.pokt.network",
+        "cap:pocket-rpc"
+      ],
+      "success_rate": 94.39999999999999,
+      "latency_ms": 951
+    },
+    {
+      "bootstrap_block_id": 74,
+      "name": "IP Geolocation",
+      "skill": "ip-geolocation",
+      "category": "depin",
+      "description": "IP Geolocation — x402-native depin service on QuickSilver catalog block 74. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://api.ipinfo.io/v1/x402",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:74",
+        "vendor:api.ipinfo.io",
+        "cap:ip-geolocation"
+      ],
+      "success_rate": 95.4,
+      "latency_ms": 998
+    },
+    {
+      "bootstrap_block_id": 75,
+      "name": "Domain WHOIS",
+      "skill": "domain-whois",
+      "category": "depin",
+      "description": "Domain WHOIS — x402-native depin service on QuickSilver catalog block 75. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.whois.io/v1/lookup",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:depin",
+        "block:75",
+        "vendor:x402.whois.io",
+        "cap:domain-whois"
+      ],
+      "success_rate": 96.1,
+      "latency_ms": 1045
+    },
+    {
+      "bootstrap_block_id": 76,
+      "name": "Telegram Send",
+      "skill": "telegram-send",
+      "category": "data",
+      "description": "Telegram Send — x402-native data service on QuickSilver catalog block 76. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.tg-agent.io/v1/send",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:76",
+        "vendor:x402.tg-agent.io",
+        "cap:telegram-send"
+      ],
+      "success_rate": 97.1,
+      "latency_ms": 1092
+    },
+    {
+      "bootstrap_block_id": 77,
+      "name": "Discord Post",
+      "skill": "discord-post",
+      "category": "data",
+      "description": "Discord Post — x402-native data service on QuickSilver catalog block 77. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.discord.io/v1/post",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:77",
+        "vendor:x402.discord.io",
+        "cap:discord-post"
+      ],
+      "success_rate": 88.2,
+      "latency_ms": 1139
+    },
+    {
+      "bootstrap_block_id": 78,
+      "name": "Twitter Post",
+      "skill": "twitter-post",
+      "category": "data",
+      "description": "Twitter Post — x402-native data service on QuickSilver catalog block 78. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.x-agent.io/v1/tweet",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:78",
+        "vendor:x402.x-agent.io",
+        "cap:twitter-post"
+      ],
+      "success_rate": 88.9,
+      "latency_ms": 1186
+    },
+    {
+      "bootstrap_block_id": 79,
+      "name": "SendGrid Email",
+      "skill": "sendgrid-email",
+      "category": "data",
+      "description": "SendGrid Email — x402-native data service on QuickSilver catalog block 79. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.sendgrid.io/v1/send",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:79",
+        "vendor:x402.sendgrid.io",
+        "cap:sendgrid-email"
+      ],
+      "success_rate": 89.89999999999999,
+      "latency_ms": 1233
+    },
+    {
+      "bootstrap_block_id": 80,
+      "name": "Twilio SMS",
+      "skill": "twilio-sms",
+      "category": "data",
+      "description": "Twilio SMS — x402-native data service on QuickSilver catalog block 80. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.twilio.io/v1/sms",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:80",
+        "vendor:x402.twilio.io",
+        "cap:twilio-sms"
+      ],
+      "success_rate": 90.9,
+      "latency_ms": 1280
+    },
+    {
+      "bootstrap_block_id": 81,
+      "name": "Notion Append",
+      "skill": "notion-append",
+      "category": "data",
+      "description": "Notion Append — x402-native data service on QuickSilver catalog block 81. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.notion.io/v1/append",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:81",
+        "vendor:x402.notion.io",
+        "cap:notion-append"
+      ],
+      "success_rate": 91.6,
+      "latency_ms": 1327
+    },
+    {
+      "bootstrap_block_id": 82,
+      "name": "Sheets Log",
+      "skill": "sheets-log",
+      "category": "data",
+      "description": "Sheets Log — x402-native data service on QuickSilver catalog block 82. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.sheets.io/v1/append",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:82",
+        "vendor:x402.sheets.io",
+        "cap:sheets-log"
+      ],
+      "success_rate": 92.6,
+      "latency_ms": 1374
+    },
+    {
+      "bootstrap_block_id": 83,
+      "name": "GitHub Issue",
+      "skill": "github-issue",
+      "category": "data",
+      "description": "GitHub Issue — x402-native data service on QuickSilver catalog block 83. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.github.io/v1/issue",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:83",
+        "vendor:x402.github.io",
+        "cap:github-issue"
+      ],
+      "success_rate": 93.60000000000001,
+      "latency_ms": 1421
+    },
+    {
+      "bootstrap_block_id": 84,
+      "name": "Trello Card",
+      "skill": "trello-card",
+      "category": "data",
+      "description": "Trello Card — x402-native data service on QuickSilver catalog block 84. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.trello.io/v1/add",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:84",
+        "vendor:x402.trello.io",
+        "cap:trello-card"
+      ],
+      "success_rate": 94.3,
+      "latency_ms": 1468
+    },
+    {
+      "bootstrap_block_id": 85,
+      "name": "Calendly Check",
+      "skill": "calendly-check",
+      "category": "data",
+      "description": "Calendly Check — x402-native data service on QuickSilver catalog block 85. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.calendly.io/v1/avail",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:85",
+        "vendor:x402.calendly.io",
+        "cap:calendly-check"
+      ],
+      "success_rate": 95.3,
+      "latency_ms": 1515
+    },
+    {
+      "bootstrap_block_id": 86,
+      "name": "Slack Message",
+      "skill": "slack-message",
+      "category": "data",
+      "description": "Slack Message — x402-native data service on QuickSilver catalog block 86. Listed price 0.002 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.002,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.slack.io/v1/message",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:86",
+        "vendor:x402.slack.io",
+        "cap:slack-message"
+      ],
+      "success_rate": 96.3,
+      "latency_ms": 1562
+    },
+    {
+      "bootstrap_block_id": 87,
+      "name": "Zapier Trigger",
+      "skill": "zapier-trigger",
+      "category": "data",
+      "description": "Zapier Trigger — x402-native data service on QuickSilver catalog block 87. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.zapier.io/v1/hook",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:87",
+        "vendor:x402.zapier.io",
+        "cap:zapier-trigger"
+      ],
+      "success_rate": 97,
+      "latency_ms": 1609
+    },
+    {
+      "bootstrap_block_id": 88,
+      "name": "Firebase Push",
+      "skill": "firebase-push",
+      "category": "data",
+      "description": "Firebase Push — x402-native data service on QuickSilver catalog block 88. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.fcm.io/v1/notify",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:88",
+        "vendor:x402.fcm.io",
+        "cap:firebase-push"
+      ],
+      "success_rate": 88.1,
+      "latency_ms": 1656
+    },
+    {
+      "bootstrap_block_id": 89,
+      "name": "GitHub PR",
+      "skill": "github-pr",
+      "category": "data",
+      "description": "GitHub PR — x402-native data service on QuickSilver catalog block 89. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.github.io/v1/pr",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:89",
+        "vendor:x402.github.io",
+        "cap:github-pr"
+      ],
+      "success_rate": 89.10000000000001,
+      "latency_ms": 1703
+    },
+    {
+      "bootstrap_block_id": 90,
+      "name": "Instagram Reply",
+      "skill": "instagram-reply",
+      "category": "data",
+      "description": "Instagram Reply — x402-native data service on QuickSilver catalog block 90. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.ig-agent.io/v1/reply",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:90",
+        "vendor:x402.ig-agent.io",
+        "cap:instagram-reply"
+      ],
+      "success_rate": 89.8,
+      "latency_ms": 1750
+    },
+    {
+      "bootstrap_block_id": 91,
+      "name": "OCR (Tesseract)",
+      "skill": "ocr-tesseract",
+      "category": "compute",
+      "description": "OCR (Tesseract) — x402-native compute service on QuickSilver catalog block 91. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/ocr",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:91",
+        "vendor:agentsvc.io",
+        "cap:ocr-tesseract"
+      ],
+      "success_rate": 90.8,
+      "latency_ms": 1797
+    },
+    {
+      "bootstrap_block_id": 92,
+      "name": "PDF Parser",
+      "skill": "pdf-parser",
+      "category": "compute",
+      "description": "PDF Parser — x402-native compute service on QuickSilver catalog block 92. Listed price 0.02 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.02,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/pdf-parse",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:92",
+        "vendor:agentsvc.io",
+        "cap:pdf-parser"
+      ],
+      "success_rate": 91.8,
+      "latency_ms": 1844
+    },
+    {
+      "bootstrap_block_id": 93,
+      "name": "QR Generator",
+      "skill": "qr-generator",
+      "category": "compute",
+      "description": "QR Generator — x402-native compute service on QuickSilver catalog block 93. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/qr-gen",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:93",
+        "vendor:agentsvc.io",
+        "cap:qr-generator"
+      ],
+      "success_rate": 92.5,
+      "latency_ms": 1891
+    },
+    {
+      "bootstrap_block_id": 94,
+      "name": "URL Shortener",
+      "skill": "url-shortener",
+      "category": "compute",
+      "description": "URL Shortener — x402-native compute service on QuickSilver catalog block 94. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/shorten",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:94",
+        "vendor:agentsvc.io",
+        "cap:url-shortener"
+      ],
+      "success_rate": 93.5,
+      "latency_ms": 1938
+    },
+    {
+      "bootstrap_block_id": 95,
+      "name": "MD Converter",
+      "skill": "md-converter",
+      "category": "compute",
+      "description": "MD Converter — x402-native compute service on QuickSilver catalog block 95. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/md-convert",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:95",
+        "vendor:agentsvc.io",
+        "cap:md-converter"
+      ],
+      "success_rate": 94.5,
+      "latency_ms": 1985
+    },
+    {
+      "bootstrap_block_id": 96,
+      "name": "Regex Builder",
+      "skill": "regex-builder",
+      "category": "compute",
+      "description": "Regex Builder — x402-native compute service on QuickSilver catalog block 96. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/regex-gen",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:96",
+        "vendor:agentsvc.io",
+        "cap:regex-builder"
+      ],
+      "success_rate": 95.2,
+      "latency_ms": 2032
+    },
+    {
+      "bootstrap_block_id": 97,
+      "name": "Image Resizer",
+      "skill": "image-resizer",
+      "category": "compute",
+      "description": "Image Resizer — x402-native compute service on QuickSilver catalog block 97. Listed price 0.002 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.002,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/img-resize",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:97",
+        "vendor:agentsvc.io",
+        "cap:image-resizer"
+      ],
+      "success_rate": 96.19999999999999,
+      "latency_ms": 2079
+    },
+    {
+      "bootstrap_block_id": 98,
+      "name": "Whisper Audio",
+      "skill": "whisper-audio",
+      "category": "compute",
+      "description": "Whisper Audio — x402-native compute service on QuickSilver catalog block 98. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/whisper",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:98",
+        "vendor:agentsvc.io",
+        "cap:whisper-audio"
+      ],
+      "success_rate": 97.2,
+      "latency_ms": 2126
+    },
+    {
+      "bootstrap_block_id": 99,
+      "name": "Video Trimmer",
+      "skill": "video-trimmer",
+      "category": "compute",
+      "description": "Video Trimmer — x402-native compute service on QuickSilver catalog block 99. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/vid-trim",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:99",
+        "vendor:agentsvc.io",
+        "cap:video-trimmer"
+      ],
+      "success_rate": 88,
+      "latency_ms": 2173
+    },
+    {
+      "bootstrap_block_id": 100,
+      "name": "JSON Fixer",
+      "skill": "json-fixer",
+      "category": "llm",
+      "description": "JSON Fixer — x402-native llm service on QuickSilver catalog block 100. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://agentsvc.io/api/json-fix",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:100",
+        "vendor:agentsvc.io",
+        "cap:json-fixer"
+      ],
+      "success_rate": 89,
+      "latency_ms": 2220
+    },
+    {
+      "bootstrap_block_id": 101,
+      "name": "Patent Search",
+      "skill": "patent-search",
+      "category": "data",
+      "description": "Patent Search — x402-native data service on QuickSilver catalog block 101. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.patents.io/v1/query",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:101",
+        "vendor:x402.patents.io",
+        "cap:patent-search"
+      ],
+      "success_rate": 90,
+      "latency_ms": 2267
+    },
+    {
+      "bootstrap_block_id": 102,
+      "name": "Recipe Analysis",
+      "skill": "recipe-analysis",
+      "category": "data",
+      "description": "Recipe Analysis — x402-native data service on QuickSilver catalog block 102. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.recipe.io/v1/search",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:102",
+        "vendor:x402.recipe.io",
+        "cap:recipe-analysis"
+      ],
+      "success_rate": 90.7,
+      "latency_ms": 2314
+    },
+    {
+      "bootstrap_block_id": 103,
+      "name": "Satellite Live",
+      "skill": "satellite-live",
+      "category": "data",
+      "description": "Satellite Live — x402-native data service on QuickSilver catalog block 103. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.sat-track.io/v1/live",
+      "invoke_template": {
+        "httpMethod": "GET",
+        "bodyShape": "none"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:103",
+        "vendor:x402.sat-track.io",
+        "cap:satellite-live"
+      ],
+      "success_rate": 91.69999999999999,
+      "latency_ms": 2361
+    },
+    {
+      "bootstrap_block_id": 104,
+      "name": "LinkedIn OSINT",
+      "skill": "linkedin-osint",
+      "category": "data",
+      "description": "LinkedIn OSINT — x402-native data service on QuickSilver catalog block 104. Listed price 0.1 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.1,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.li-agent.io/v1/profile",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:104",
+        "vendor:x402.li-agent.io",
+        "cap:linkedin-osint"
+      ],
+      "success_rate": 92.7,
+      "latency_ms": 2408
+    },
+    {
+      "bootstrap_block_id": 105,
+      "name": "YouTube Parse",
+      "skill": "youtube-parse",
+      "category": "data",
+      "description": "YouTube Parse — x402-native data service on QuickSilver catalog block 105. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.yt-agent.io/v1/parse",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:105",
+        "vendor:x402.yt-agent.io",
+        "cap:youtube-parse"
+      ],
+      "success_rate": 93.4,
+      "latency_ms": 2455
+    },
+    {
+      "bootstrap_block_id": 106,
+      "name": "Gold RWA Price",
+      "skill": "gold-rwa-price",
+      "category": "data",
+      "description": "Gold RWA Price — x402-native data service on QuickSilver catalog block 106. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.metals.io/v1/gold",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:106",
+        "vendor:x402.metals.io",
+        "cap:gold-rwa-price"
+      ],
+      "success_rate": 94.39999999999999,
+      "latency_ms": 2502
+    },
+    {
+      "bootstrap_block_id": 107,
+      "name": "Bridge Quote",
+      "skill": "bridge-quote",
+      "category": "data",
+      "description": "Bridge Quote — x402-native data service on QuickSilver catalog block 107. Listed price 0.005 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.005,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.bridge.io/v1/quote",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:107",
+        "vendor:x402.bridge.io",
+        "cap:bridge-quote"
+      ],
+      "success_rate": 95.4,
+      "latency_ms": 2549
+    },
+    {
+      "bootstrap_block_id": 108,
+      "name": "Distance Calc",
+      "skill": "distance-calc",
+      "category": "data",
+      "description": "Distance Calc — x402-native data service on QuickSilver catalog block 108. Listed price 0.001 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.001,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.maps.io/v1/dist",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:108",
+        "vendor:x402.maps.io",
+        "cap:distance-calc"
+      ],
+      "success_rate": 96.1,
+      "latency_ms": 2596
+    },
+    {
+      "bootstrap_block_id": 109,
+      "name": "Obsidian Sync",
+      "skill": "obsidian-sync",
+      "category": "data",
+      "description": "Obsidian Sync — x402-native data service on QuickSilver catalog block 109. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/obsidian",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:109",
+        "vendor:mcp.xpay.sh",
+        "cap:obsidian-sync"
+      ],
+      "success_rate": 97.1,
+      "latency_ms": 2643
+    },
+    {
+      "bootstrap_block_id": 110,
+      "name": "Postgres Query",
+      "skill": "postgres-query",
+      "category": "compute",
+      "description": "Postgres Query — x402-native compute service on QuickSilver catalog block 110. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/postgres",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:compute",
+        "block:110",
+        "vendor:mcp.xpay.sh",
+        "cap:postgres-query"
+      ],
+      "success_rate": 88.2,
+      "latency_ms": 2690
+    },
+    {
+      "bootstrap_block_id": 111,
+      "name": "Box Management",
+      "skill": "box-management",
+      "category": "data",
+      "description": "Box Management — x402-native data service on QuickSilver catalog block 111. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/box",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:111",
+        "vendor:mcp.xpay.sh",
+        "cap:box-management"
+      ],
+      "success_rate": 88.9,
+      "latency_ms": 2737
+    },
+    {
+      "bootstrap_block_id": 112,
+      "name": "n8n Workflow",
+      "skill": "n8n-workflow",
+      "category": "data",
+      "description": "n8n Workflow — x402-native data service on QuickSilver catalog block 112. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/n8n",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:112",
+        "vendor:mcp.xpay.sh",
+        "cap:n8n-workflow"
+      ],
+      "success_rate": 89.89999999999999,
+      "latency_ms": 2784
+    },
+    {
+      "bootstrap_block_id": 113,
+      "name": "Deep Researcher",
+      "skill": "deep-researcher",
+      "category": "data",
+      "description": "Deep Researcher — x402-native data service on QuickSilver catalog block 113. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://mcp.xpay.sh/researcher",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:113",
+        "vendor:mcp.xpay.sh",
+        "cap:deep-researcher"
+      ],
+      "success_rate": 90.9,
+      "latency_ms": 2831
+    },
+    {
+      "bootstrap_block_id": 114,
+      "name": "AdPrompt Brand",
+      "skill": "adprompt-brand",
+      "category": "llm",
+      "description": "AdPrompt Brand — x402-native llm service on QuickSilver catalog block 114. Listed price 0.03 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.03,
+      "pricing_unit": "request",
+      "endpoint_url": "https://adprompt.ai/api/v1/brand",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:114",
+        "vendor:adprompt.ai",
+        "cap:adprompt-brand"
+      ],
+      "success_rate": 91.6,
+      "latency_ms": 2878
+    },
+    {
+      "bootstrap_block_id": 115,
+      "name": "AdPrompt Budget",
+      "skill": "adprompt-budget",
+      "category": "data",
+      "description": "AdPrompt Budget — x402-native data service on QuickSilver catalog block 115. Listed price 0.03 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.03,
+      "pricing_unit": "request",
+      "endpoint_url": "https://adprompt.ai/api/v1/budget",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:data",
+        "block:115",
+        "vendor:adprompt.ai",
+        "cap:adprompt-budget"
+      ],
+      "success_rate": 92.6,
+      "latency_ms": 2925
+    },
+    {
+      "bootstrap_block_id": 116,
+      "name": "AdPrompt Copy",
+      "skill": "adprompt-copy",
+      "category": "llm",
+      "description": "AdPrompt Copy — x402-native llm service on QuickSilver catalog block 116. Listed price 0.03 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.03,
+      "pricing_unit": "request",
+      "endpoint_url": "https://adprompt.ai/api/v1/copy",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:llm",
+        "block:116",
+        "vendor:adprompt.ai",
+        "cap:adprompt-copy"
+      ],
+      "success_rate": 93.60000000000001,
+      "latency_ms": 2972
+    },
+    {
+      "bootstrap_block_id": 117,
+      "name": "World ID Check",
+      "skill": "world-id-check",
+      "category": "a2a",
+      "description": "World ID Check — x402-native a2a service on QuickSilver catalog block 117. Listed price 0.05 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.05,
+      "pricing_unit": "request",
+      "endpoint_url": "https://x402.worldcoin.org/v1/verify",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:117",
+        "vendor:x402.worldcoin.org",
+        "cap:world-id-check"
+      ],
+      "success_rate": 94.3,
+      "latency_ms": 3019
+    },
+    {
+      "bootstrap_block_id": 118,
+      "name": "AsterPay SEPA",
+      "skill": "asterpay-sepa",
+      "category": "a2a",
+      "description": "AsterPay SEPA — x402-native a2a service on QuickSilver catalog block 118. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://asterpay.io/api/v1/sepa",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:118",
+        "vendor:asterpay.io",
+        "cap:asterpay-sepa"
+      ],
+      "success_rate": 95.3,
+      "latency_ms": 3066
+    },
+    {
+      "bootstrap_block_id": 119,
+      "name": "AEON Retail",
+      "skill": "aeon-retail",
+      "category": "a2a",
+      "description": "AEON Retail — x402-native a2a service on QuickSilver catalog block 119. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://aeon.xyz/api/v1/pay",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:119",
+        "vendor:aeon.xyz",
+        "cap:aeon-retail"
+      ],
+      "success_rate": 96.3,
+      "latency_ms": 3113
+    },
+    {
+      "bootstrap_block_id": 120,
+      "name": "Observability",
+      "skill": "observability",
+      "category": "a2a",
+      "description": "Observability — x402-native a2a service on QuickSilver catalog block 120. Listed price 0.01 USDC per request (see pricing_unit). Invoke via metered proxy; buyer authenticates with Supabase session.",
+      "price_usdc": 0.01,
+      "pricing_unit": "request",
+      "endpoint_url": "https://xpay.sh/api/observability",
+      "invoke_template": {
+        "httpMethod": "POST",
+        "bodyShape": "quicksilver_input"
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "array"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "sample_output": null,
+      "tags": [
+        "qs-bootstrap",
+        "cat:a2a",
+        "block:120",
+        "vendor:xpay.sh",
+        "cap:observability"
+      ],
+      "success_rate": 97,
+      "latency_ms": 360
+    }
+  ]
+}

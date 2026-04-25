@@ -1,0 +1,6 @@
+# Python 3.11+ recommended. Pin loosely for local dev; tighten for deploy.
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+sentence-transformers>=3.0.0
+supabase>=2.9.0
+python-dotenv>=1.0.0

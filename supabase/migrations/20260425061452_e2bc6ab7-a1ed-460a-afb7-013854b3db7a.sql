@@ -1,0 +1,1 @@
+ALTER TABLE public.wallets ALTER COLUMN balance_usdc SET DEFAULT 0;

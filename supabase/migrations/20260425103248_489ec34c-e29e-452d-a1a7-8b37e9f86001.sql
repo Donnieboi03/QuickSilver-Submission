@@ -1,0 +1,2 @@
+ALTER TABLE public.agents ADD COLUMN IF NOT EXISTS is_catalog_seed BOOLEAN NOT NULL DEFAULT false;
+CREATE INDEX IF NOT EXISTS agents_is_catalog_seed_idx ON public.agents (is_catalog_seed) WHERE is_catalog_seed = true;

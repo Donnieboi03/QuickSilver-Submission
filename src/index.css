@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================================================================
+   Liquid Mercury — QuickSilver Design System
+   All colors in HSL. Never use raw colors in components.
+   ================================================================ */
+
+@layer base {
+  :root {
+    /* Core surfaces */
+    --background: 230 20% 4%;
+    --foreground: 210 25% 96%;
+
+    --card: 230 18% 7%;
+    --card-foreground: 210 25% 96%;
+
+    --popover: 230 22% 6%;
+    --popover-foreground: 210 25% 96%;
+
+    /* Mercury silver as primary */
+    --primary: 210 30% 88%;
+    --primary-foreground: 230 30% 6%;
+
+    --secondary: 230 15% 14%;
+    --secondary-foreground: 210 25% 92%;
+
+    --muted: 230 14% 12%;
+    --muted-foreground: 220 12% 60%;
+
+    --accent: 250 80% 70%;
+    --accent-foreground: 230 30% 6%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 25% 98%;
+
+    --border: 220 18% 16%;
+    --input: 220 18% 14%;
+    --ring: 210 60% 70%;
+
+    --radius: 0.875rem;
+
+    /* Mercury palette */
+    --mercury-100: 210 35% 92%;
+    --mercury-300: 210 25% 78%;
+    --mercury-500: 215 22% 60%;
+    --mercury-700: 220 20% 38%;
+    --mercury-900: 225 22% 14%;
+
+    --cool-blue: 210 90% 65%;
+    --violet: 265 85% 70%;
+    --verified: 158 70% 50%;
+    --warning: 38 95% 60%;
+
+    /* Category tints */
+    --cat-llm: 265 85% 70%;
+    --cat-data: 195 90% 60%;
+    --cat-a2a: 158 70% 55%;
+    --cat-compute: 30 95% 60%;
+    --cat-depin: 320 80% 65%;
+
+    /* Gradients */
+    --gradient-mercury: linear-gradient(135deg, hsl(210 35% 92%) 0%, hsl(210 60% 75%) 35%, hsl(250 70% 70%) 100%);
+    --gradient-mercury-dark: linear-gradient(135deg, hsl(225 25% 18%) 0%, hsl(230 30% 10%) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(220 25% 16% / 0.6) 0%, hsl(230 30% 8% / 0.4) 100%);
+    --gradient-shimmer: linear-gradient(110deg, transparent 30%, hsl(210 50% 90% / 0.25) 50%, transparent 70%);
+
+    /* Shadows */
+    --shadow-mercury: 0 10px 40px -10px hsl(210 80% 60% / 0.35), 0 0 0 1px hsl(210 35% 80% / 0.08);
+    --shadow-glass: 0 8px 32px -12px hsl(230 80% 4% / 0.6), inset 0 1px 0 0 hsl(210 40% 90% / 0.06);
+    --shadow-glow: 0 0 30px hsl(250 80% 70% / 0.4);
+
+    /* Sidebar */
+    --sidebar-background: 230 22% 5%;
+    --sidebar-foreground: 210 20% 85%;
+    --sidebar-primary: 210 30% 88%;
+    --sidebar-primary-foreground: 230 30% 6%;
+    --sidebar-accent: 230 18% 10%;
+    --sidebar-accent-foreground: 210 25% 95%;
+    --sidebar-border: 220 18% 14%;
+    --sidebar-ring: 210 60% 70%;
+  }
+
+  /* Single dark theme — Liquid Mercury is dark by design */
+  .dark { color-scheme: dark; }
+}
+
+@layer base {
+  * { @apply border-border; }
+
+  html, body, #root { @apply h-full; }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% -10%, hsl(250 80% 30% / 0.18), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 90% 110%, hsl(210 90% 40% / 0.12), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono, code, kbd { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+}
+
+@layer components {
+  .glass {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-glass);
+  }
+
+  .mercury-text {
+    background: var(--gradient-mercury);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .mercury-border {
+    position: relative;
+  }
+  .mercury-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, hsl(210 40% 80% / 0.4), hsl(250 60% 50% / 0.2), hsl(210 40% 80% / 0.4));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  .shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-shimmer);
+    transform: translateX(-100%);
+    animation: shimmer 2.6s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .scroll-rail {
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scroll-rail::-webkit-scrollbar { display: none; }
+  .scroll-rail > * { scroll-snap-align: start; }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes mercury-pulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.04); }
+}

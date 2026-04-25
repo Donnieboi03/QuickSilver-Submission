@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Placeholder">
+  <defs>
+    <linearGradient id="ph-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12151f"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </linearGradient>
+    <linearGradient id="ph-mark" x1="20%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#3d4558"/>
+      <stop offset="100%" stop-color="#252a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" rx="12" fill="url(#ph-bg)"/>
+  <rect x="24" y="24" width="272" height="152" rx="8" fill="none" stroke="#1e2433" stroke-width="1"/>
+  <g transform="translate(120 56)">
+    <path fill="url(#ph-mark)" d="M40 20c12 0 21.5 8.5 21.5 21.5 0 12.8-8.5 25-21.5 38.5-13-13.5-21.5-25.7-21.5-38.5C19 28.5 28.5 20 40 20z"/>
+    <ellipse cx="40" cy="34" rx="9" ry="6.5" fill="#12151f" opacity="0.35"/>
+  </g>
+  <text
+    x="160"
+    y="168"
+    text-anchor="middle"
+    fill="#4a5568"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="11"
+    letter-spacing="0.08em"
+  >
+    QuickSilver
+  </text>
+</svg>

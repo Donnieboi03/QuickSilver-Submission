@@ -1,0 +1,7 @@
+project_id = "xhcdwbsmvwxvjdidxgbc"
+
+[functions.infer-agent-schema]
+verify_jwt = false
+
+[functions.semantic-gateway]
+verify_jwt = false
